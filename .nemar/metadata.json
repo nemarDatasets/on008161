@@ -1,36 +1,85 @@
 {
   "version": "2.0",
-  "dataset_id": "on008161",
-  "source": "openneuro",
-  "source_id": "ds008161",
+  "pipeline_stage": "validated",
   "title": "Auditory-motor EEG (one-channel)",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
-    "Laura Raiff": {},
+    "Laura Raiff": {
+      "orcid": "0009-0007-4689-4934"
+    },
     "Gabrielle Bulter": {},
     "Kailyn McFarlane": {},
     "Bharath Chandrasekaran": {},
     "Kevin R. Sitek": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008161.v1.0.4",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008161",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008161",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "R21DC022906"
+      "funder_name": "NIH",
+      "award_number": "R21DC022906"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".fif",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".npz",
+    ".pkl",
+    ".tsv",
+    ".wav",
+    ".yml"
+  ],
+  "description": "This dataset contains one-channel EEG recordings collected during auditory-motor tasks. It is organized according to the BIDS standard and shared as raw data for reuse in auditory and motor neuroscience research.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory-motor"
+    },
+    {
+      "term": "single-channel EEG"
+    },
+    {
+      "term": "auditory perception"
+    }
+  ],
+  "source_hash": "2bfa01416ad7698509ea02d84b2392447f7992cfea7e03cf85c2439c31e70727"
 }
