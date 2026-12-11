@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory-motor EEG (one-channel)",
+  "description": "This dataset contains one-channel EEG recordings acquired during auditory-motor tasks. It is organized according to the EEG-BIDS specification and shared as a raw BIDS dataset. The data were collected at Northwestern University.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -13,6 +14,20 @@
     "Bharath Chandrasekaran": {},
     "Kevin R. Sitek": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory-motor"
+    },
+    {
+      "term": "single-channel EEG"
+    },
+    {
+      "term": "auditory perception"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008161.v1.0.4",
@@ -47,12 +62,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "90.79 GB (804 files)"
   ],
   "formats": [
     ".bdf",
@@ -65,21 +80,6 @@
     ".tsv",
     ".wav",
     ".yml"
-  ],
-  "description": "This dataset contains one-channel EEG recordings collected during auditory-motor tasks. It is organized according to the BIDS standard and shared as raw data for reuse in auditory and motor neuroscience research.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "auditory-motor"
-    },
-    {
-      "term": "single-channel EEG"
-    },
-    {
-      "term": "auditory perception"
-    }
   ],
   "source_hash": "2bfa01416ad7698509ea02d84b2392447f7992cfea7e03cf85c2439c31e70727"
 }
