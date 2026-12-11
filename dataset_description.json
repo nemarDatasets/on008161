@@ -12,7 +12,7 @@
   "Funding": [
     "R21DC022906"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008161.v1.0.4",
+  "DatasetDOI": "10.82901/nemar.on008161",
   "License": "CC0",
   "EthicsApprovals": [
     "Northwestern University IRB: STU00219782"
@@ -23,5 +23,6 @@
       "URL": "https://openneuro.org/datasets/ds008161/versions/1.0.4",
       "Version": "1.0.4"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
