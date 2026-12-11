@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008161",
+  "source": "openneuro",
+  "source_id": "ds008161",
+  "title": "Auditory-motor EEG (one-channel)",
+  "authors": {
+    "Laura Raiff": {},
+    "Gabrielle Bulter": {},
+    "Kailyn McFarlane": {},
+    "Bharath Chandrasekaran": {},
+    "Kevin R. Sitek": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008161.v1.0.4",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.7.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "R21DC022906"
+    }
+  ]
+}
