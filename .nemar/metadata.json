@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory-motor EEG (one-channel)",
-  "description": "This dataset contains one-channel EEG recordings acquired during auditory-motor tasks. It is organized according to the EEG-BIDS specification and shared as a raw BIDS dataset. The data were collected at Northwestern University.",
+  "description": "This dataset contains one-channel EEG recordings acquired during auditory-motor tasks. It is organized in BIDS format and was collected at Northwestern University. It supports research on auditory-motor processing using minimal-channel EEG.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,13 +16,16 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "auditory-motor"
     },
     {
-      "term": "single-channel EEG"
+      "term": "one-channel EEG"
     },
     {
       "term": "auditory perception"
@@ -81,5 +84,5 @@
     ".wav",
     ".yml"
   ],
-  "source_hash": "2bfa01416ad7698509ea02d84b2392447f7992cfea7e03cf85c2439c31e70727"
+  "source_hash": "8499ff2a1d5c44d8d2066f7164ccdfaade193a7be2def39d6865ad925bff5c4f"
 }
